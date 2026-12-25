@@ -220,3 +220,16 @@ footer {
 @media (max-width: 580px) {
   .nav-links { display: none; }
 }
+.footer-email {
+  display: inline-block;
+  font-family: 'Cinzel', serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  color: var(--gold);
+  text-decoration: none;
+  border-bottom: 1px solid var(--gold-dim);
+  padding-bottom: 2px;
+  margin-bottom: 1.5rem;
+  transition: color 0.3s, border-color 0.3s;
+}
+.footer-email:hover { color: var(--cream); border-color: var(--cream); }
